@@ -223,6 +223,11 @@ Selected test cases are automated using Katalon Studio. The workflow described i
 5. Review the execution results.
 6. Prepare a test summary report.
 
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f639ff22-09c2-48ba-8cc0-4c9cd20d440d" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/1739e271-1960-4af9-9911-f5ccea436410" />
+
+
+
 ## Test Documentation
 
 The supporting test artifacts are available through the following project resources:
