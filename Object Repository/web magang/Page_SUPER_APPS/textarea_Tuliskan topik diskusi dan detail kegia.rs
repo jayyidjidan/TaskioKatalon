@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Tuliskan topik diskusi dan detail kegia</name>
+   <tag></tag>
+   <elementGuidId>15ada55d-22ac-40e7-b96c-ae2de21d26a5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#topik_diskusi</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'topik_diskusi']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Tuliskan topik diskusi dan detail kegiatan yang dilakukan...&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>485dc20d-2a58-4861-8ff9-a834fa680511</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>topik_diskusi</value>
+      <webElementGuid>d39bedab-aefd-4a6e-8677-6577c55dc2a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>topik_diskusi</value>
+      <webElementGuid>6cd4c217-ec8e-4ba2-8c4f-a5a6b3582b26</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>4</value>
+      <webElementGuid>2a176ca3-b814-4afe-992c-a55c4bae3648</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Tuliskan topik diskusi dan detail kegiatan yang dilakukan...</value>
+      <webElementGuid>e4875b07-0140-4c8b-b483-ec4bab395169</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 </value>
+      <webElementGuid>127654c5-c6ee-451a-81c3-879b054211d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-0f0a8cd1f9a1b71570d121192c38fea9</value>
+      <webElementGuid>2b0abdac-e37b-48d9-809f-dc660505f3fa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'topik_diskusi']</value>
+      <webElementGuid>74fe04d8-9f51-46fa-9752-0dd0bd6cea1a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'topik_diskusi']</value>
+      <webElementGuid>59fcdc5d-a8a4-4c1a-b3e9-5ddb2229040d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@id = 'topik_diskusi' and @name = 'topik_diskusi' and @placeholder = 'Tuliskan topik diskusi dan detail kegiatan yang dilakukan...']</value>
+      <webElementGuid>d258de44-e6a8-425c-ad4d-10dda1a4b12e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

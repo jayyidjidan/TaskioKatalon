@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Client Name_nama_klien</name>
+   <tag></tag>
+   <elementGuidId>4fe9220f-8def-4c97-baa8-25a1b96c10a6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@name='nama_klien']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>input[name=&quot;nama_klien&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>input[name=&quot;nama_klien&quot;]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>211a6f05-3044-4228-a026-492987123495</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full h-12 px-4 rounded-2xl border border-border bg-white</value>
+      <webElementGuid>21fd0ba7-ae22-45c7-92d6-2d00d3533d73</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>nama_klien</value>
+      <webElementGuid>a72ee73a-cb01-47df-b368-b7df4e3164b7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;font-sans bg-dashboard text-text-primary&quot;]/div[@class=&quot;flex min-h-screen&quot;]/div[@class=&quot;flex flex-col flex-1&quot;]/main[@class=&quot;p-8&quot;]/div[@class=&quot;max-w-3xl&quot;]/div[@class=&quot;bg-white border border-border rounded-2xl p-6&quot;]/form[1]/div[@class=&quot;grid grid-cols-1 md:grid-cols-2 gap-4&quot;]/div[1]/input[@class=&quot;w-full h-12 px-4 rounded-2xl border border-border bg-white&quot;]</value>
+      <webElementGuid>a4568c74-6da8-46bc-9795-72632ebd9d12</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@name='nama_klien']</value>
+      <webElementGuid>85bebf01-f03e-46e8-9d07-b986f5dbf4d7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/input</value>
+      <webElementGuid>ea67664e-b3f2-49d8-a2f5-e65f4cabc6f8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@name = 'nama_klien']</value>
+      <webElementGuid>a0637c8e-13b6-4f9e-9907-2adee3f81dcb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

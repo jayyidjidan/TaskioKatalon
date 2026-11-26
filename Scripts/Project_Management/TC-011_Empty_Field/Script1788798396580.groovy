@@ -18,10 +18,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.openBrowser(null)
-
-WebUI.navigateToUrl('http://127.0.0.1:8000/login')
-
 WebUI.callTestCase(findTestCase('Authentication_Authrozition/Login/Login_PM'), [:], FailureHandling.STOP_ON_FAILURE)
 
 WebUI.click(findTestObject('Page_Laravel/a_Projects'))
@@ -30,8 +26,8 @@ WebUI.click(findTestObject('Page_Laravel/button_Add Project'))
 
 WebUI.click(findTestObject('Page_Laravel/button_Save (2)'))
 
-WebUI.click(findTestObject('Page_Laravel/p_The nama proyek field is required'))
-
 WebUI.assertElementText(findTestObject('Page_Laravel/p_The nama proyek field is required'), 'The nama proyek field is required.', 
     0)
+
+WebUI.closeBrowser()
 

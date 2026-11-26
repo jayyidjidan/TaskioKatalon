@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>summary_Finance</name>
+   <tag></tag>
+   <elementGuidId>7cd48a69-523f-462f-bfc7-7708d2bf726e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Clients'])[1]/following::summary[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Finance ⌄&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>summary</value>
+      <webElementGuid>18d5e34a-052c-42f9-ba44-59bd01ef03b7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex items-center justify-between px-4 py-3 rounded-2xl cursor-pointer hover:bg-[#EFEFEF] transition</value>
+      <webElementGuid>e2f509b4-e6fa-4f4d-9712-163758a67ebf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            Finance
+                            ⌄
+                        </value>
+      <webElementGuid>b2c2ffad-0063-4921-a603-c19c19141fa7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;font-sans bg-dashboard text-text-primary&quot;]/div[@class=&quot;flex min-h-screen&quot;]/aside[@class=&quot;w-90 bg-sidebar border-r border-border flex flex-col h-screen overflow-hidden sticky top-0&quot;]/nav[@class=&quot;flex-1 px-4 overflow-y-auto&quot;]/ul[@class=&quot;space-y-2&quot;]/li[3]/details[1]/summary[@class=&quot;flex items-center justify-between px-4 py-3 rounded-2xl cursor-pointer hover:bg-[#EFEFEF] transition&quot;]</value>
+      <webElementGuid>70fe441b-3718-47d9-8b34-2d7a71fd999f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Clients'])[1]/following::summary[1]</value>
+      <webElementGuid>bddf453c-b8a2-4a36-ac25-05841fd51027</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tasks'])[1]/following::summary[1]</value>
+      <webElementGuid>e6d48fb2-4992-495c-9a5d-05b10fcac4f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[3]/details/summary</value>
+      <webElementGuid>a2f8e033-0a87-497c-9f2e-3e85f8b934d9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//summary[(text() = '
+                            Finance
+                            ⌄
+                        ' or . = '
+                            Finance
+                            ⌄
+                        ')]</value>
+      <webElementGuid>59ee05d3-fb6a-45e9-bbbf-1be1375aa9e0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

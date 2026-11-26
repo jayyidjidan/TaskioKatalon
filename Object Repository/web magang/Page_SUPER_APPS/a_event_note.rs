@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_event_note</name>
+   <tag></tag>
+   <elementGuidId>5f6109c6-c7fd-4b1c-a229-04d981daf95c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.transition-all[href=&quot;https\:\/\/simmagang\.vokasioner\.my\.id\/mahasiswa\/my-logbook&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and (@href = 'https://simmagang.vokasioner.my.id/mahasiswa/my-logbook')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;event_note Logbook&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>709da693-4751-416e-92b2-a54d393c51ce</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://simmagang.vokasioner.my.id/mahasiswa/my-logbook</value>
+      <webElementGuid>00b72e6f-27a9-48a7-867a-0f7110cf2cb9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-blue-100/70 hover:bg-blue-800/50 hover:text-white flex items-center gap-3 px-5 py-3 transition-all</value>
+      <webElementGuid>1598af87-07f4-41be-82db-ff3ff86b4da8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                        event_note
+                        Logbook
+                    </value>
+      <webElementGuid>ba906ac8-02ca-4181-80cc-b5d17a3511fd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-cf4ebd97f4e601b7cc47d0c5f47e95c5</value>
+      <webElementGuid>600ab446-4b4d-4e36-aa22-7c28fb344b32</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and (@href = 'https://simmagang.vokasioner.my.id/mahasiswa/my-logbook')]</value>
+      <webElementGuid>9e407f74-f5ed-4917-b9fb-88fdd1785589</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition-all ') and (@href = 'https://simmagang.vokasioner.my.id/mahasiswa/my-logbook')]</value>
+      <webElementGuid>d902cc3f-0b98-4a24-aa12-b955390ef4b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://simmagang.vokasioner.my.id/mahasiswa/my-logbook' and (text() = '
+                        event_note
+                        Logbook
+                    ' or . = '
+                        event_note
+                        Logbook
+                    ')]</value>
+      <webElementGuid>dffdf4ee-1971-4bad-b660-05f4759dabe6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -10,6 +10,10 @@
          <value>li:nth-child(2) li:nth-child(1) .rounded-xl.block</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@href = 'http://127.0.0.1:8000/projects' and (text() = 'Projects' or . = 'Projects')]</value>
+      </entry>
+      <entry>
          <key>XPATH</key>
          <value>//*[(name() = 'li') and (position() = 2)]//*[(name() = 'li') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' block ')]</value>
       </entry>
@@ -29,7 +33,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>852cf3dc-9d16-4a52-995c-369bac8e6486</webElementGuid>
+      <webElementGuid>ded44470-9a15-40ac-9805-6f3a7e61110f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +41,7 @@
       <name>href</name>
       <type>Main</type>
       <value>http://127.0.0.1:8000/projects</value>
-      <webElementGuid>f05c28e7-df8a-4ba4-8e69-cf54bf4d19c8</webElementGuid>
+      <webElementGuid>da8117cb-d7b5-4d73-a64b-2dab745d88f6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +49,7 @@
       <name>class</name>
       <type>Main</type>
       <value>block px-4 py-2 rounded-xl hover:bg-[#EFEFEF]</value>
-      <webElementGuid>e44b894f-8443-4bd3-9297-58ebd69cd1c1</webElementGuid>
+      <webElementGuid>8253777c-c00e-4519-bd5f-1ed4aef3260e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -53,7 +57,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Projects</value>
-      <webElementGuid>366d21bd-67af-46d4-9429-ec7dcf0b0cc8</webElementGuid>
+      <webElementGuid>e50a885b-0a36-42e5-b652-00c08eb76c4f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +65,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-067cc5b01a0160496b049ccad742b38b</value>
-      <webElementGuid>5a34f509-b778-42d1-9ed5-8a4a7ae3c50b</webElementGuid>
+      <webElementGuid>2f29798c-016c-4146-be4e-993825704921</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +73,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[(name() = 'li') and (position() = 2)]//*[(name() = 'li') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' block ')]</value>
-      <webElementGuid>d84e083e-4da8-41d9-9d2a-9bd7e315e2e9</webElementGuid>
+      <webElementGuid>8b396412-2aa2-46df-914d-4041e8bd5f7b</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +81,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[(name() = 'li') and (position() = 2)]//*[(name() = 'li') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' block ')]</value>
-      <webElementGuid>4c014730-f12b-4ee7-9c1f-b5537bd2dd17</webElementGuid>
+      <webElementGuid>aeeccc9a-95ac-4dbb-918f-ae8de16b7d29</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,6 +89,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = 'http://127.0.0.1:8000/projects' and (text() = 'Projects' or . = 'Projects')]</value>
-      <webElementGuid>3b5cdc53-9fe2-4ebb-a009-979fa9c08c1f</webElementGuid>
+      <webElementGuid>49eef97e-1096-4f92-8346-585438985d68</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

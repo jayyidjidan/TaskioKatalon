@@ -32,3 +32,5 @@ WebUI.click(findTestObject('Page_Laravel/button_Save (1)'))
 
 WebUI.assertElementText(findTestObject('Page_Laravel/div_Data berhasil diperbarui'), 'Data berhasil diperbarui', 0)
 
+WebUI.closeBrowser()
+

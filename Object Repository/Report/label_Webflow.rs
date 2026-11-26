@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_Webflow</name>
+   <tag></tag>
+   <elementGuidId>7310eeec-479c-4466-8237-69cf5b7a9ffc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Webflow']/parent::*</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Webflow&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>6115d5c8-9837-4472-a58b-6ca3e1a78b5c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-100 p-2 rounded</value>
+      <webElementGuid>324b6420-d7ea-4792-a6e3-a4bf089ce9ae</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            
+                            Webflow
+                        </value>
+      <webElementGuid>39322015-4aec-40fa-9fae-7272fe00a07d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;font-sans bg-dashboard text-text-primary&quot;]/div[@class=&quot;flex min-h-screen&quot;]/div[@class=&quot;flex flex-col flex-1&quot;]/main[@class=&quot;p-8&quot;]/div[@class=&quot;max-w-3xl mx-auto&quot;]/div[@class=&quot;bg-white border border-border rounded-2xl p-6&quot;]/form[1]/div[@class=&quot;mb-6&quot;]/div[@class=&quot;max-h-48 overflow-y-auto border border-border bg-gray-50 rounded-xl p-4 grid grid-cols-2 md:grid-cols-3 gap-2&quot;]/label[@class=&quot;flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-100 p-2 rounded&quot;]</value>
+      <webElementGuid>8c8d3b6a-6f02-4a28-a337-76b95d540431</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Webflow']/parent::*</value>
+      <webElementGuid>12e7e49c-90a0-48de-a005-971cddba4ca8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//label[5]</value>
+      <webElementGuid>8dae0649-ef68-439d-8f60-fc936a0f2a7b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = '
+                            
+                            Webflow
+                        ' or . = '
+                            
+                            Webflow
+                        ')]</value>
+      <webElementGuid>09cf498d-8c0e-441e-b482-987afbe23a96</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

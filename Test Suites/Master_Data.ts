@@ -25,6 +25,12 @@
          <value></value>
          <variableId>329bfc2a-1fe0-4b44-ba32-e9b6a06cccff</variableId>
       </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>9ba10274-2d30-4f1b-994d-f441c13bfe35</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>445bfca2-a32d-4a36-8f70-724011d8efe0</guid>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>summary_Report</name>
+   <tag></tag>
+   <elementGuidId>6f114fde-1a50-4c54-a0b2-465d28ac0666</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='All Overtime History'])[1]/following::summary[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Report ⌄&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>summary</value>
+      <webElementGuid>21ae873f-c062-4189-a13a-b28d32bfdca0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex items-center justify-between px-4 py-3 rounded-2xl cursor-pointer hover:bg-[#EFEFEF] transition</value>
+      <webElementGuid>d4a6c4b4-a6ba-429a-8439-02288ab155bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            Report
+                            ⌄
+                        </value>
+      <webElementGuid>8aba0443-859f-4bed-a82e-a31c9fb977c7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;font-sans bg-dashboard text-text-primary&quot;]/div[@class=&quot;flex min-h-screen&quot;]/aside[@class=&quot;w-90 bg-sidebar border-r border-border flex flex-col h-screen overflow-hidden sticky top-0&quot;]/nav[@class=&quot;flex-1 px-4 overflow-y-auto&quot;]/ul[@class=&quot;space-y-2&quot;]/li[6]/details[1]/summary[@class=&quot;flex items-center justify-between px-4 py-3 rounded-2xl cursor-pointer hover:bg-[#EFEFEF] transition&quot;]</value>
+      <webElementGuid>faaaff48-cb6f-41df-bfe0-0ad6df456f5a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='All Overtime History'])[1]/following::summary[1]</value>
+      <webElementGuid>ce55700a-ad08-4d8d-8a08-ffb62824eb77</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Overtime Approvals'])[1]/following::summary[1]</value>
+      <webElementGuid>29b43b3b-52e0-4616-8809-4353d7deb9d6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[6]/details/summary</value>
+      <webElementGuid>4e7f6f6e-ea54-406e-b9d2-ad33b15cc6ab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//summary[(text() = '
+                            Report
+                            ⌄
+                        ' or . = '
+                            Report
+                            ⌄
+                        ')]</value>
+      <webElementGuid>7ca8137f-e66c-4e27-ad24-62de56af3216</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

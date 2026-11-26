@@ -24,8 +24,10 @@ WebUI.navigateToUrl('http://127.0.0.1:8000/login')
 
 WebUI.click(findTestObject('Page_Login/a_Forgot Password'))
 
-WebUI.click(findTestObject('Page_Daily Scrum/button_Reset Password'))
+WebUI.click(findTestObject('Page_ChangePassword/button_Reset Password'))
 
-WebUI.assertElementText(findTestObject('Page_Daily Scrum/Page_Daily Scrum/p_The email field is required'), 'The email field is required.', 
+WebUI.assertElementText(findTestObject('Page_ChangePassword/Page_Daily Scrum/p_The email field is required'), 'The email field is required.', 
     0)
+
+WebUI.closeBrowser()
 

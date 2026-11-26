@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_add</name>
+   <tag></tag>
+   <elementGuidId>420cae0c-768b-4307-800e-695f21a4f2f4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.ub-btn-secondary.text-xs</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@class and contains(concat(' ', normalize-space(@class), ' '), ' ub-btn-secondary ') and contains(concat(' ', normalize-space(@class), ' '), ' text-xs ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;add Tambah&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>7d83cc13-4793-4605-ad97-ed0c055ad910</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://simmagang.vokasioner.my.id/mahasiswa/logbook/create?transaksi_utama_id=2930</value>
+      <webElementGuid>8ff847a5-adaa-4a15-b969-72447496c092</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ub-btn-secondary px-3 py-2 text-xs</value>
+      <webElementGuid>7142b51e-be9e-4778-bb5a-b2e11357f1fc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                    add
+                                    Tambah
+                                </value>
+      <webElementGuid>4dec45d6-9285-48e9-9988-4deff10c85fe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-97b09fc8982ee56d4b1d1f9efe9bd9ed</value>
+      <webElementGuid>29adec73-04da-4ae2-9ee3-0895f97bf2da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//a[@class and contains(concat(' ', normalize-space(@class), ' '), ' ub-btn-secondary ') and contains(concat(' ', normalize-space(@class), ' '), ' text-xs ')]</value>
+      <webElementGuid>45292282-3b36-4977-aee0-76102733ff79</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@class and contains(concat(' ', normalize-space(@class), ' '), ' ub-btn-secondary ') and contains(concat(' ', normalize-space(@class), ' '), ' text-xs ')]</value>
+      <webElementGuid>2d4645ed-4bec-490f-b33b-d2d74ede6dcc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://simmagang.vokasioner.my.id/mahasiswa/logbook/create?transaksi_utama_id=2930' and (text() = '
+                                    add
+                                    Tambah
+                                ' or . = '
+                                    add
+                                    Tambah
+                                ')]</value>
+      <webElementGuid>32fd7c9f-af85-4f21-b120-8af2861f03e2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

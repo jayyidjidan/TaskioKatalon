@@ -18,6 +18,8 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
+WebUI.callTestCase(findTestCase('Authentication_Authrozition/Login/Login_Superadmin'), [:], FailureHandling.STOP_ON_FAILURE)
+
 WebUI.click(findTestObject('Page_Laravel/summary_Master Data (2)'))
 
 WebUI.click(findTestObject('Page_Laravel/a_Task Status (2)'))
@@ -25,4 +27,6 @@ WebUI.click(findTestObject('Page_Laravel/a_Task Status (2)'))
 WebUI.click(findTestObject('Page_Laravel/button_Delete'))
 
 WebUI.assertElementText(findTestObject('Page_Laravel/div_Data berhasil dihapus'), 'Data berhasil dihapus', 0)
+
+WebUI.closeBrowser()
 

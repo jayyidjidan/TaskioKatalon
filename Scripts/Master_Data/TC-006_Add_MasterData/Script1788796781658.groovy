@@ -32,3 +32,15 @@ WebUI.click(findTestObject('Page_Laravel/button_Save (1)'))
 
 WebUI.assertElementText(findTestObject('Page_Laravel/div_Data berhasil ditambahkan'), 'Data berhasil ditambahkan', 0)
 
+WebUI.callTestCase(findTestCase('Authentication_Authrozition/Login/Login_Superadmin'), [:], FailureHandling.STOP_ON_FAILURE)
+
+WebUI.click(findTestObject('MasterData/Page_Laravel/summary_Master Data'))
+
+WebUI.click(findTestObject('MasterData/Page_Laravel/a_Task Status'))
+
+WebUI.click(findTestObject('MasterData/Page_Laravel/button_Add Task Status'))
+
+WebUI.click(findTestObject('MasterData/Page_Laravel/button_Save'))
+
+WebUI.closeBrowser()
+

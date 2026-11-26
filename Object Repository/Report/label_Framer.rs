@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_Framer</name>
+   <tag></tag>
+   <elementGuidId>a15d6ad8-1e81-4d72-b49a-8faed71a4a39</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='Framer']/parent::*</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Framer&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>4e6af3c7-c40a-4044-ae90-11e8d791554f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-100 p-2 rounded</value>
+      <webElementGuid>8e436923-ee54-4a53-ad35-1617fc8a7e00</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            
+                            Framer
+                        </value>
+      <webElementGuid>28ecb4c8-12cd-456f-8b46-3d4c40732e89</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;font-sans bg-dashboard text-text-primary&quot;]/div[@class=&quot;flex min-h-screen&quot;]/div[@class=&quot;flex flex-col flex-1&quot;]/main[@class=&quot;p-8&quot;]/div[@class=&quot;max-w-3xl mx-auto&quot;]/div[@class=&quot;bg-white border border-border rounded-2xl p-6&quot;]/form[1]/div[@class=&quot;mb-6&quot;]/div[@class=&quot;max-h-48 overflow-y-auto border border-border bg-gray-50 rounded-xl p-4 grid grid-cols-2 md:grid-cols-3 gap-2&quot;]/label[@class=&quot;flex items-center gap-2 text-sm cursor-pointer hover:bg-gray-100 p-2 rounded&quot;]</value>
+      <webElementGuid>805338ae-996d-4f6c-a394-28860b581fdd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Framer']/parent::*</value>
+      <webElementGuid>e8a6e9d3-744f-443e-a8b2-59c7273c697a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//label[4]</value>
+      <webElementGuid>b99ed8e4-8389-4599-9ae6-b435f3b5a0df</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = '
+                            
+                            Framer
+                        ' or . = '
+                            
+                            Framer
+                        ')]</value>
+      <webElementGuid>5a0f6049-1a46-4c0c-9ac4-b503f1acd6b6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

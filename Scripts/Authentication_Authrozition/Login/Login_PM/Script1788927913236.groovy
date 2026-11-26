@@ -24,7 +24,7 @@ WebUI.navigateToUrl('http://127.0.0.1:8000/login')
 
 WebUI.setText(findTestObject('Page_Login/input_Masukkan username atau email'), 'pm@plainthing.com')
 
-WebUI.setEncryptedText(findTestObject('Page_Login/input_password'), 'ruoRx/xY6o0flKkzyU66/A==')
+WebUI.setEncryptedText(findTestObject('Page_Login/input_password'), 'pM/QAmp8SOU3lf+VfTDAIA==')
 
 WebUI.click(findTestObject('Page_Login/button_Login'))
 

@@ -26,8 +26,8 @@ WebUI.setText(findTestObject('Page_Login/input_Masukkan username atau email'), '
 
 WebUI.setEncryptedText(findTestObject('Page_Login/input_password'), 'wnyfFS7E83DgQTXXzpli+Q==')
 
-WebUI.click(findTestObject('Page_Login/div_Invalid username_email or password'))
-
-WebUI.assertElementText(findTestObject('Page_Login/div_Invalid username_email or password'), 'Invalid username/email or password.', 
+WebUI.assertElementText(findTestObject('Page_Login/div_Invalid username_email or password'), 'Invalid username_email or password', 
     0)
+
+WebUI.closeBrowser()
 

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>LogBook</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>37d57902-22ec-4e7a-9743-0120dd325434</dataFileGUID>
+   <dataSourceUrl></dataSourceUrl>
+   <driver>InternalData</driver>
+   <data>09-09-2026 Mengerjekan+Proyek+Klien Merevisi+2+Halaman+untuk+Prototype</data>
+   <data>10-09-2026 Mengerjekan+Proyek+Klien Memperbaiki+Component+Table</data>
+   <data>11-09-2026 Mengerjekan+Proyek+Klien Membuat+Component+Baru+untuk+Form</data>
+   <data>14-09-2026 Mengerjekan+Proyek+Klien Merevisi+Halaman+Riwayat</data>
+   <data>15-09-2026 Mengerjekan+Proyek+Klien Membuat+Component+Tabel+untuk+Halaman+Riwayat</data>
+   <data>16-09-2026 Mengerjekan+Proyek+Klien Membuat+Prototyping+Interaktif</data>
+   <data>17-09-2026 Mengerjekan+Proyek+Klien Mengganti+Konten+High+Fidelity+Sesuai+Wireframe</data>
+   <data>18-09-2026 Mengerjekan+Proyek+Klien Mengganti+Konten+High+Fidelity+Sesuai+Wireframe</data>
+   <data>21-09-2026 Mengerjekan+Proyek+Klien Merevisi+Tampilan+Halaman+Audit</data>
+   <data>22-09-2026 Mengerjekan+Proyek+Klien Menambahkan+Prototype+%26+Component+ke+Halaman+Audit</data>
+   <internalDataColumns>
+      <columnIndex>0</columnIndex>
+      <name>Deadline</name>
+      <size>10</size>
+   </internalDataColumns>
+   <internalDataColumns>
+      <columnIndex>1</columnIndex>
+      <name>Topik</name>
+      <size>10</size>
+   </internalDataColumns>
+   <internalDataColumns>
+      <columnIndex>2</columnIndex>
+      <name>Detail</name>
+      <size>10</size>
+   </internalDataColumns>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName></sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

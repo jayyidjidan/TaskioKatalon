@@ -12,11 +12,24 @@
       <value></value>
       <variableId>329bfc2a-1fe0-4b44-ba32-e9b6a06cccff</variableId>
    </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9ba10274-2d30-4f1b-994d-f441c13bfe35</variableId>
+   </variableLinks>
    <variable>
       <defaultValue>'superadmin@gmail.com'</defaultValue>
       <description></description>
       <id>329bfc2a-1fe0-4b44-ba32-e9b6a06cccff</id>
       <masked>false</masked>
       <name>Superadmin_Email</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>9ba10274-2d30-4f1b-994d-f441c13bfe35</id>
+      <masked>false</masked>
+      <name>variable</name>
    </variable>
 </TestCaseEntity>

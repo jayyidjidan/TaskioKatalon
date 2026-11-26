@@ -30,3 +30,5 @@ WebUI.click(findTestObject('Page_Login/button_Login'))
 
 WebUI.assertElementText(findTestObject('Page_Laravel/span_Member'), 'Member', 0)
 
+WebUI.closeBrowser()
+

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-021 Delete_Client</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c733c0c8-c5a1-46a1-9c6f-7da29aeb5b23</testCaseGuid>
+</TestCaseEntity>

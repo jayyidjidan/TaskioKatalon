@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-022 Client_Email_Duplicate</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3d8a80c0-0f64-452a-93f8-c1cb9817fa5d</testCaseGuid>
+</TestCaseEntity>
