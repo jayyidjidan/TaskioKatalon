@@ -232,6 +232,9 @@ Selected test cases are automated using Katalon Studio. The workflow described i
 
 The supporting test artifacts are available through the following project resources:
 
+<img width="1920" height="869" alt="image" src="https://github.com/user-attachments/assets/05eb1a25-6243-49a4-af53-36983ea885ec" />
+
+
 | Artifact | Description | Resource |
 |---|---|---|
 | Test Plan | Requirements, testing scope, approach, criteria, and test preparation. | [Open Test Plan](https://drive.google.com/file/d/1aGntfhlX7r2KDZQAG0rH92mcl29HpMiN/view?usp=sharing) |
